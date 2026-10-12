@@ -179,3 +179,37 @@ td
 </body>
 
 </html>
+<html>
+<body>
+<!--StartFragment--><h2 dir="ltr">Fixed Tower Crane: Design Problem Definition</h2>
+<h3 dir="ltr">1. Basic survey and requirements</h3>
+<p dir="ltr"><strong>Where the need comes from:</strong> High-rise and large construction projects need to move heavy materials (concrete buckets, rebar bundles, precast panels, formwork) to great heights and across a wide area. Doing this by hand, with hoists, or with mobile cranes is slow, limited in height, or unsafe.</p>
+<p dir="ltr"><strong>Survey findings (existing solutions)</strong></p>
+<div dir="ltr">
+Type | Observation
+-- | --
+Mobile / truck crane | Flexible, but limited height and reach, and it blocks site space
+Hammerhead (fixed) tower crane | Best height and radius, small footprint, needs a foundation
+Luffing-jib tower crane | Good for congested sites, lower capacity at the tip
+Self-erecting crane | Quick setup, but low capacity and height
+Material hoist / lift | Vertical only, no horizontal coverage
+
+</div>
+<h3 dir="ltr">7. Problem definition, Version 1.3 (with functions)</h3>
+<blockquote dir="ltr">
+<p dir="ltr"><em>Design a fixed tower crane that performs the functions of supporting itself on a foundation, providing height, lifting and lowering loads, moving them radially, rotating them through 360°, balancing the overturning moment, being controlled from a cabin, and preventing unsafe operation, while meeting the capacity, wind, power, site, standards, cost and schedule constraints.</em></p>
+</blockquote>
+<h3 dir="ltr">8. Problem definition, Version 1.4 (final)</h3>
+<blockquote dir="ltr">
+<p dir="ltr"><em>Design a fixed hammerhead tower crane, supported on a reinforced concrete foundation, for high-rise and large-scale construction. It shall:</em></p>
+<ul dir="ltr">
+<li><em>lift a rated load of [X] t (with [Y] t at jib tip), over a jib radius of [R] m and a hook height of [H] m;</em></li>
+<li><em>hoist, trolley and slew with controlled speeds, with slewing through 360°;</em></li>
+<li><em>remain stable against overturning using a counterweight, and resist wind loads up to the permitted limit;</em></li>
+<li><em>be driven by electric motors and gearboxes on a 3-phase supply, controlled from an operator cabin through an electric panel;</em></li>
+<li><em>include safety devices (load moment limiter, limit switches, brakes, anemometer, emergency stop);</em></li>
+<li><em>be modular, transportable, and erectable, climbable and dismantlable on site;</em></li>
+<li><em>comply with applicable IS / ISO / FEM standards; and</em></li>
+<li><em>be economical in cost, energy use and maintenance, with a long, reliable service life.</em></li></ul></blockquote><!--EndFragment-->
+</body>
+</html>
